@@ -1,4 +1,4 @@
-1. Fotos: copia en img/ con estos nombres (.jpg, vertical 3:4): hero1, hero2, hero3, muestra1 a muestra6, ambiente1, ambiente2.
+1. Fotos: copia en la raíz con estos nombres (.jpg, vertical 3:4): hero1, hero2, hero3, muestra1 a muestra6, ambiente1, ambiente2.
    Solo fotos propias o generadas por vosotras. Los huecos sin foto muestran su nombre.
 2. En index.html ya está el código de Payhip (ya puesto: FL8PY).
 3. En el pie, pon los enlaces reales de aviso legal y privacidad.
