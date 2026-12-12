@@ -1,5 +1,5 @@
 1. Fotos: copia en img/ con estos nombres (.jpg, vertical 3:4): hero1, hero2, hero3, muestra1 a muestra6, ambiente1, ambiente2.
    Solo fotos propias o generadas por vosotras. Los huecos sin foto muestran su nombre.
-2. En index.html sustituye XXXXX por el código del producto de Payhip.
+2. En index.html ya está el código de Payhip (ya puesto: FL8PY).
 3. En el pie, pon los enlaces reales de aviso legal y privacidad.
 4. En Payhip: precio 7,90 con IVA incluido; súbelo a 9,90 al acabar el lanzamiento y cambia el texto de la web.
