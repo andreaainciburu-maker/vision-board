@@ -29,3 +29,21 @@ p+p{margin-top:16px}.lead{font-style:italic;color:#6d655b;max-width:420px;margin
 .steps h3{font-weight:600;font-size:17px;margin:10px 0 4px}
 details{border-bottom:1px solid #dccfbc;text-align:left;padding:18px 0}summary{cursor:pointer;font-weight:600}details p{margin-top:10px}
 footer{font-size:13px;color:#6d655b}footer.wrap{padding:44px 28px}a{color:inherit}
+
+.pill{display:inline-block;margin:26px 0 0;padding:6px 18px;border:1px solid #8c7557;border-radius:30px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8c7557}
+.incl{display:inline-block;margin-top:6px;font-size:14px;color:#3a352f}
+.small{font-size:14px;color:#6d655b;margin-top:14px}
+.pages{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin:34px auto 0;max-width:640px}
+.pages.three{grid-template-columns:repeat(3,1fr);gap:14px;max-width:660px}
+.pages figure{background:#fff;box-shadow:0 10px 28px #5b4a3025;line-height:0}
+.pages img{width:100%;height:auto;display:block}
+.bonus{background:#3a352f;color:#f9f6f1}
+.bonus h2{color:#f9f6f1}.bonus hr{border-color:#8c7557}.bonus .small{color:#cdbfa8}
+.badge{display:inline-block;margin-bottom:18px;padding:6px 20px;border-radius:30px;background:#c9b89e;color:#3a352f;font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:600}
+.big{font-size:21px;line-height:1.55;margin-bottom:18px}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:34px 0 8px;counter-reset:f}
+.flow li{border:1px solid #8c7557;border-radius:12px;padding:12px 8px;font-size:14px;line-height:1.4;position:relative}
+.flow li small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#c9b89e;margin-bottom:4px}
+.flow li:not(:last-child):after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:#c9b89e;font-size:16px;z-index:1}
+.bonus .tick{margin-top:34px}
+@media(max-width:560px){.flow{grid-template-columns:repeat(2,1fr)}.flow li:nth-child(2):after{content:""}.pages.three{grid-template-columns:repeat(3,1fr);gap:8px}}
